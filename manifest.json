@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Proctor Shield",
+  "version": "1.0.0",
+  "description": "Terminates client-side exam restrictions in the background.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["counter-anticheat.user.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
