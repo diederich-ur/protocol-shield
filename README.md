@@ -2,7 +2,7 @@
 
 Automatic background userscript and web status runner built to restore native text selection, neutralize client-side proctoring locks, and filter violation telemetry across desktop and mobile browsers.
 
-**Live Setup & Status Page:** [https://bagiwjordan-olsen.github.io/exam2.0/](https://bagiwjordan-olsen.github.io/exam2.0/)
+**Live Setup & Status Page:** 
 
 ---
 
