@@ -2,7 +2,7 @@
 
 Automatic background userscript and web status runner built to restore native text selection, neutralize client-side proctoring locks, and filter violation telemetry across desktop and mobile browsers.
 
-**Live Setup & Status Page:** 
+**Live Setup & Status Page:** https://diederich-ur.github.io/protocol-shield/
 
 ---
 
